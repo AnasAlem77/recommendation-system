@@ -1,0 +1,14 @@
+user_id,item_id,category,rating,purchases,searches
+active_u1,Atomic Habits,Books,5,1,4
+active_u1,Deep Work,Books,5,1,3
+active_u1,Mechanical Keyboard,Tech,4,1,5
+active_u2,Atomic Habits,Books,5,1,2
+active_u2,The Pragmatic Programmer,Books,5,1,4
+active_u2,Mechanical Keyboard,Tech,5,1,6
+active_u2,Ultrawide Monitor,Tech,4,0,5
+active_u3,Dune,Books,4,1,3
+active_u3,Wireless Mouse,Tech,5,1,4
+active_u3,Desk Lamp,Accessories,4,1,2
+active_u1,The Pragmatic Programmer,Books,0,0,2
+active_u1,Ultrawide Monitor,Tech,0,0,3
+active_u1,Desk Lamp,Accessories,0,0,1

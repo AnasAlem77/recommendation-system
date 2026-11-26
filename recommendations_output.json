@@ -1,0 +1,46 @@
+{
+  "active_u1": {
+    "Tech": [
+      {
+        "rank": 1,
+        "item_id": "Wireless Mouse",
+        "hybrid_score": 0.6
+      }
+    ],
+    "Books": [
+      {
+        "rank": 1,
+        "item_id": "Dune",
+        "hybrid_score": 0.0
+      }
+    ]
+  },
+  "active_u2": {
+    "Books": [
+      {
+        "rank": 1,
+        "item_id": "Deep Work",
+        "hybrid_score": 1.0
+      },
+      {
+        "rank": 2,
+        "item_id": "Dune",
+        "hybrid_score": 0.001
+      }
+    ],
+    "Accessories": [
+      {
+        "rank": 1,
+        "item_id": "Desk Lamp",
+        "hybrid_score": 0.4207
+      }
+    ],
+    "Tech": [
+      {
+        "rank": 1,
+        "item_id": "Wireless Mouse",
+        "hybrid_score": 0.0
+      }
+    ]
+  }
+}
